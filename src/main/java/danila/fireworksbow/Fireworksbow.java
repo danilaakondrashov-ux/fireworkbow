@@ -50,5 +50,6 @@ public class Fireworksbow {
                        shooter.getX(),shooter.getEyeY()-0.15,shooter.getZ(),true);
            }
        });
+       items.register(bus);
     }
 }
